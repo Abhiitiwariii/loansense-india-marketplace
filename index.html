@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock - Multi Timezone</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>World Clock</h1>
+        <p class="subtitle">Current time across different time zones</p>
+        
+        <div class="timezone-controls">
+            <input 
+                type="text" 
+                id="timezoneInput" 
+                placeholder="Enter timezone (e.g., America/New_York)" 
+                class="input-field"
+            >
+            <button id="addTimezoneBtn" class="btn-add">Add Timezone</button>
+        </div>
+
+        <div id="clocksContainer" class="clocks-container">
+            <!-- Clocks will be dynamically added here -->
+        </div>
+
+        <div class="preset-timezones">
+            <h3>Quick Add:</h3>
+            <div class="preset-buttons">
+                <button class="preset-btn" data-timezone="America/New_York">New York (EST)</button>
+                <button class="preset-btn" data-timezone="Europe/London">London (GMT)</button>
+                <button class="preset-btn" data-timezone="Asia/Tokyo">Tokyo (JST)</button>
+                <button class="preset-btn" data-timezone="Australia/Sydney">Sydney (AEDT)</button>
+                <button class="preset-btn" data-timezone="Asia/Kolkata">India (IST)</button>
+                <button class="preset-btn" data-timezone="Europe/Paris">Paris (CET)</button>
+                <button class="preset-btn" data-timezone="Asia/Dubai">Dubai (GST)</button>
+                <button class="preset-btn" data-timezone="America/Los_Angeles">Los Angeles (PST)</button>
+            </div>
+        </div>
+
+        <button id="clearAllBtn" class="btn-clear">Clear All</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
